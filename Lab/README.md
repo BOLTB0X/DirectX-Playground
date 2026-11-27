@@ -770,6 +770,14 @@ CPU가 프레임 N 데이터 기록
 
 ## Study
 
+- [Rendering Pipeline (Basic)](https://github.com/BOLTB0X/DirectX-Playground/blob/main/Lab/DX11_Studies/RenderPipeline.md)
+
+- [Matrix](https://github.com/BOLTB0X/DirectX-Playground/blob/main/Lab/DX11_Studies/Matrix.md)
+
+- [Quaternion](https://github.com/BOLTB0X/DirectX-Playground/blob/main/Lab/DX11_Studies/Quaternion.md)
+
+- [Network Basic](https://github.com/BOLTB0X/DirectX-Playground/blob/main/Lab/DX11_Studies/networkBasic.md)
+
 - [Noise](https://github.com/BOLTB0X/DirectX11-Draw/blob/main/Lab/DX11_Studies/Noise.md)
 
 - [FBM](https://github.com/BOLTB0X/DirectX11-Draw/blob/main/Lab/DX11_Studies/FBM.md)
