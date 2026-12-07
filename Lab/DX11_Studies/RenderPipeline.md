@@ -4,17 +4,19 @@
 
 *ex 게임에서 3D 캐릭터를 화면에 출력한다고 생각해 보면,* *캐릭터의 정점 데이터와 카메라 정보, 재질, 조명 등의 정보를 이용해 최종 픽셀을 만들어 내는 것*
 
-<div style="text-align: center;">
-<img src="https://img2024.cnblogs.com/blog/1740093/202403/1740093-20240321102658517-1866140528.png" alt="Example Image" width="90%">
+<p align="center">
+   
+   <img src="https://camo.githubusercontent.com/518a7d14f305139d126ca2d7ad94886c257fc11d80a3f102d12901e359ab16f5/68747470733a2f2f696d67323032342e636e626c6f67732e636f6d2f626c6f672f313734303039332f3230323430332f313734303039332d32303234303332313130323635383531372d313836363134303532382e706e67" alt="Example Image" width="90%"> 
    <br/> 이미지 출처: https://www.cnblogs.com/code-fun/p/18086633
-</div>
+  
+</p>
 
 기본적인 흐름은 다음과 같음
 
-<div style="text-align: center;">
-<img src="https://github.com/BOLTB0X/DirectX-Playground/blob/main/DemoGIF/RenderingPipeline.png?raw=true" alt="Example Image" width="90%">
+<p align="center">
+   <img src="https://github.com/BOLTB0X/DirectX-Playground/blob/main/DemoGIF/RenderingPipeline.png?raw=true" alt="Example Image" width="90%">
    <br/> AI 생성 이미지
-</div>
+</p>
 
 *실제 GPU 파이프라인에는 Input Assembler, Tessellation, Geometry Shader, Output Merger 등 더 많은 단계가 있지만 이번에는 기본 흐름에 집중*
 
@@ -28,10 +30,10 @@
 
 게임에서 CPU와 GPU는 대략 다음과 같이 협력
 
-<div style="text-align: center;">
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Division_of_labor_cpu_and_gpu.svg/1920px-Division_of_labor_cpu_and_gpu.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20160707165529" alt="Example Image" width="90%">
+<p align="center">
+   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Division_of_labor_cpu_and_gpu.svg/1920px-Division_of_labor_cpu_and_gpu.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20160707165529" alt="Example Image" width="90%">
    <br/> 이미지 출처: https://commons.wikimedia.org/wiki/File%3ADivision_of_labor_cpu_and_gpu.svg
-</div>
+</p>
 
 ```
 [CPU: 프레임 준비]
@@ -84,10 +86,10 @@
 
 모델의 정점은 Local Space에 존재할 수 있음
 
-<div style="text-align: center;">
-<img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/0*q9Hk3AEEDnOYG8PJ.png" alt="Example Image" width="90%">
+<p align="center">
+   <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/0*q9Hk3AEEDnOYG8PJ.png" alt="Example Image" width="90%">
    <br/> 이미지 출처: https://developer.unigine.com/en/docs/2.15/code/fundamentals/matrices/
-</div>
+</p>
 
 **이를 Model, View, Projection 변환을 거쳐 Clip Space로 변환하는 작업이 Vertex Shader에서 이루어짐**
 
@@ -127,10 +129,10 @@ Rasterization을 통해 생성된 Fragment를 입력으로 받아 픽셀 색상�
 - 재질에 따른 색상 계산
 - 최종 색상 출력
 
-<div style="text-align: center;">
-<img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*dH87YnXhSpOjteyp3RDMng.png" alt="Example Image" width="90%">
+<p align="center">
+   <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*dH87YnXhSpOjteyp3RDMng.png" alt="Example Image" width="90%">
    <br/> 이미지 출처: https://miro.medium.com/v2/resize:fit:1400
-</div>
+</p>
 
 ```cpp
 // 이 코드는 빨간색을 출력하는 간단한 Pixel Shader
@@ -152,10 +154,10 @@ float4 PSMain() : SV_TARGET
 
 **Depth Test는 새로운 Fragment가 기존에 기록된 픽셀보다 카메라에 가까운지 판단하는 과정**
 
-<div style="text-align: center;">
-<img src="https://images.contentful.com/lpm57et4ut1g/55wP7Nrlm0WoY8qCcMmQYY/405e4f32e5ecce2d3a5b83e8e40b1beb/2016June14_CPU-GPU_CPU-DSP_TA_12.jpg" alt="Example Image" width="90%">
+<p align="center">
+   <img src="https://images.contentful.com/lpm57et4ut1g/55wP7Nrlm0WoY8qCcMmQYY/405e4f32e5ecce2d3a5b83e8e40b1beb/2016June14_CPU-GPU_CPU-DSP_TA_12.jpg" alt="Example Image" width="90%">
    <br/> 이미지 출처: https://www.ednchina.com/news/201606141002.html
-</div>
+</p>
 
 - A 물체의 깊이: 0.3
 - B 물체의 깊이: 0.7
@@ -172,10 +174,10 @@ float4 PSMain() : SV_TARGET
 
 Blending은 새롭게 출력하려는 색상과 기존 Render Target의 색상을 혼합하는 기능
 
-<div style="text-align: center;">
+<p align="center">
 <img src="https://layerfusion.github.io/static/images/transparent.png" alt="Example Image" width="90%">
    <br/> 이미지 출처: https://layerfusion.github.io/
-</div>
+</p>
 
 ex 투명도 50%인 빨간색을 기존 파란색 위에 출력한다고 생각해 보면
 
